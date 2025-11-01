@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="A szoba 50 árnyalata">
+    <meta property="og:description" content="A szoba 50 árnyalata">
+    <meta property="og:image" content="https://www.50arnyalat.hu/images/og-image.jpg">
+    <meta property="og:url" content="https://www.50arnyalat.hu/">
+    <meta property="og:type" content="website">
+    <title>A szoba 50 árnyalata</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <script src="js/theme-switcher.js" defer></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <!--header section -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/logo2.png" class="keep" alt="Logo">
+            <img src="images/logo1.png" class="keep" alt="Logo">
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html#home" id="navHome">Rólunk</a>
+            <a href="index.html#service" id="navService">Szolgáltatások</a>
+            <a href="references.html" id="navReferences">Referenciák</a>
+            <a href="index.html#price" id="navPrice">Árak</a>
+            <a href="index.html#about" id="navContact">Kapcsolat</a>
+            <select id="languageSelect">
+                <option value="hu">HU</option>
+                <option value="es">ES</option>
+            </select>
+            <a class="btn3 keep" href="tel:+36203475390" id="navBtn"><i class='bx bx-phone'></i> Árajánlat kérése</a>
+
+        </nav>
+
+        <div class="icons">
+            <div class="fas fa-bars" id="menuBtn"></div>
+        </div>
+    </header>
+
+    <div class="imprint">
+        <div class="image-container">
+            <div class="image">
+                <img src="images/IMG_0005.JPG" class="keep" alt="imprintImage1">
+            </div>
+            <div class="image">
+                <img src="images/IMG_1610.jpeg" class="keep" alt="imprintImage2">
+            </div>
+        </div>
+
+        <p id="imprintP1"><span>Cég neve: </span>A szoba 50 árnyalata</p>
+        <p id="imprintP2"><span>Telefonszám: </span><a href="tel:+36203475390"> +36203475390</a></p>
+        <p id="imprintP3"><span>Email: </span><a
+                href="mailto:szobaotvenarnyalata@gmail.com">szobaotvenarnyalata@gmail.com</a></p>
+        <p id="imprintP4"><span>Webfejlesztő: </span><a href="https://www.ngaborwebdev.hu" target="_blank">Németh Gábor</a></p>
+    </div>
+    
+
+    <footer class="footer keep">
+        <div class="footer-content">
+            <p id="footerP1">© A szoba 50 árnyalata. 2025</p>
+            <p id="footerP2">Minden jog fenntartva.</p>
+            <a href="imprint.html" id="footerImprint" class="imprint-link">Impresszum</a>
+        </div>
+    </footer>
+
+    <div id="themeSwitcher" title="Activar/desactivar modo oscuro">
+        <i class="fas fa-sun" id="light"></i>
+        <i class="fas fa-moon" id="dark"></i>
+    </div>
+
+    <div id="scroll" title="Ir a la parte superior">
+        <i class='bx bxs-up-arrow-circle'></i>
+    </div>
+
+    <script src="js/imprint.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="A szoba 50 árnyalata">
+    <meta property="og:description" content="A szoba 50 árnyalata">
+    <meta property="og:image" content="https://www.50arnyalat.hu/images/og-image.jpg">
+    <meta property="og:url" content="https://www.50arnyalat.hu/">
+    <meta property="og:type" content="website">
+    <title>A szoba 50 árnyalata</title>
+    
+    <!-- External Stylesheets -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    
+    <!-- External Scripts -->
+    <script src="js/theme-switcher.js" defer></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <!-- ========================================
+         HEADER & NAVIGATION
+    ======================================== -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/logo2.png" class="keep" alt="Logo">
+            <img src="images/logo1.png" class="keep" alt="Logo">
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html#home" id="navHome">Rólunk</a>
+            <a href="index.html#service" id="navService">Szolgáltatások</a>
+            <a href="references.html" id="navReferences">Referenciák</a>
+            <a href="index.html#price" id="navPrice">Árak</a>
+            <a href="index.html#about" id="navContact">Kapcsolat</a>
+            <select id="languageSelect">
+                <option value="hu" selected>HU</option>
+                <option value="es">ES</option>
+            </select>
+            <a class="btn3 keep" href="tel:+36203475390" id="navBtn">
+                <i class='bx bx-phone'></i> Árajánlat kérése
+            </a>
+        </nav>
+
+        <div class="icons">
+            <div class="fas fa-bars" id="menuBtn"></div>
+        </div>
+    </header>
+
+    <!-- ========================================
+         HOME SECTION
+    ======================================== -->
+    <section class="home keep" id="home">
+        <div class="content">
+            <h3 id="homeH3">A szoba 50 árnyalata</h3>
+            <h4 id="homeH4">Üdvözöljük weboldalunkon!</h4>
+            <p id="homeP1">Tapasztalt csapatunk készen áll arra, hogy megvalósítsa elképzeléseit és segítse az otthona vagy irodája felújításában vagy megtervezésében.</p>
+            <p id="homeP2">Nálunk az ügyfél mindig az első!</p>
+            <a href="index.html#about" id="homeBtn" class="btn1">ÍRJON NEKÜNK!</a>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICE SECTION
+    ======================================== -->
+    <section class="service" id="service">
+        <h1 class="heading" id="serviceH1"><span>Szolgáltatásaink</span></h1>
+
+        <div class="row">
+            <div class="image">
+                <img src="images/IMG_0005.JPG" class="keep" alt="Image1">
+            </div>
+            <div class="image">
+                <img src="images/IMG_1610.jpeg" class="keep" alt="Image2">
+            </div>
+
+            <div class="content">
+                <h3 id="serviceH3">Mi teszi különlegessé szolgáltatásainkat?</h3>
+                <p id="serviceP1">Tapasztalatunk és elkötelezettségünk biztosítja, hogy a végeredmény a legmagasabb minőségi szabványoknak megfeleljen. Velünk a felújítás egyszerű és stresszentes.</p>
+                <h2 id="serviceH2">Szolgáltatásaink:</h2>
+                <ul>
+                    <li id="serviceLi1">Válaszfalak bontása</li>
+                    <li id="serviceLi2">Gipszkartonozás</li>
+                    <li id="serviceLi3">Burkolás</li>
+                    <li id="serviceLi4">Padló szintezés</li>
+                    <li id="serviceLi5">Vinyl, laminált padló fektetése</li>
+                    <li id="serviceLi6">Gelletelés</li>
+                    <li id="serviceLi7">Festés</li>
+                    <li id="serviceLi8">Villanyszerelés</li>
+                </ul>
+                <p id="serviceP2">Részletes tájékoztatást nyújtunk szolgáltatásainkról, és testreszabott megoldásokat kínálunk az Ön igényei szerint.</p>
+                <a href="references.html" id="serviceBtn" class="btn2">Fotók megtekintése</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PRICE SECTION
+    ======================================== -->
+    <section class="price" id="price">
+        <h1 class="heading" id="priceH1">Árak</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th class="priceHead" id="priceHeadTh1">Munkafolyamat</th>
+                    <th class="priceHead" id="priceHeadTh2">Munkadíj</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td id="priceTd1">Kiszállás 5 km felett</td>
+                    <td>90 Ft/km</td>
+                </tr>
+                <tr>
+                    <td id="priceTd2">Anyagmozgatás (anyagbeszerzés, munkaterületre depózása, sitt hordása)</td>
+                    <td id="priceTd3">Előzetes egyeztetés alapján</td>
+                </tr>
+                
+                <!-- BONTÁS -->
+                <tr><th colspan="2" class="empty-tr"></th></tr>
+                <tr><th colspan="2" class="priceType" id="priceTh1">Bontás</th></tr>
+                <tr>
+                    <td id="priceTd4">Burkolat bontás</td>
+                    <td>2500 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd5">Válaszfal bontás (6 cm falvastagságig): gipszkarton/tégla/beton</td>
+                    <td>4000 / 6500 / 9000 Ft/m<sup>2</sup></td>
+                </tr>
+                
+                <!-- VILLANYSZERELÉS -->
+                <tr><th colspan="2" class="empty-tr"></th></tr>
+                <tr><th id="priceTh2" colspan="2" class="priceType">Villanyszerelés</th></tr>
+                <tr>
+                    <td id="priceTd6">Új kiállás kialakítása szerelvényezéssel</td>
+                    <td>30 000 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd8">Fi-relé beszerelés</td>
+                    <td>13 000 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd10">Kismegszakító beszerelés</td>
+                    <td>1300 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd12">Szerelvényezés</td>
+                    <td>3500 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd14">Lakás alelosztó szekrény beszerelés</td>
+                    <td>15 000-28 000 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd16">Új villamossági kör kialakítása 15 m vezeték hosszig (klíma, lámpa 1 kapcsolóval, bojler, csengő, dugalj kiállás)</td>
+                    <td>34 000 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd18">Új villamossági kör kialakítása 15 m vezeték hossz felett (kapcsoló, klíma kiállás, lámpa)</td>
+                    <td>40 000 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd20">Új villamossági kör kialakítása 2,5 mm² vastagságú vezetéknél nagyobb vezetékezéssel, anyag nélkül (sütő, főzőlap, nagy áramerősséget igénylő gépekhez)</td>
+                    <td>36 000 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd22">Régi villamossági kör áthúzása, korszerűsítése, szerelvényezéssel (2,5 mm² átmérőjű vezetékig anyaggal, helységenként 1 lámpa- és 2 dugalj kör kialakításával)</td>
+                    <td>25 000 Ft/db</td>
+                </tr>
+                
+                <!-- SZOBAFESTÉS, MÁZOLÁS, TAPÉTÁZÁS -->
+                <tr><th colspan="2" class="empty-tr"></th></tr>
+                <tr><th id="priceTh3" colspan="2" class="priceType">Szobafestés, mázolás, tapétázás</th></tr>
+                <tr>
+                    <td id="priceTd24">Falkaparás (előző réteg eltávolítása): festék/glett/2 réteg tapétáig</td>
+                    <td>1300 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd26">Falfixálás</td>
+                    <td>400 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd28">Glettelés 2 rétegben</td>
+                    <td>2000 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd30">Glettelés 3 rétegben</td>
+                    <td>2400 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd32">Gipszkarton glettelése, bandázsolással Q2/Q3/Q4 minőségben gépi csiszolással</td>
+                    <td>1600 / 1900 / 2000 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd34">Mélyalapozás</td>
+                    <td>400 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd36">Falfestés 2 rétegben</td>
+                    <td>1500 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd38">Színhatárképzés</td>
+                    <td>400 Ft/m</td>
+                </tr>
+                <tr>
+                    <td id="priceTd40">Élvédőzés</td>
+                    <td>850 Ft/m</td>
+                </tr>
+                <tr>
+                    <td id="priceTd42">Díszléc ragasztása akrilozással</td>
+                    <td>1000 Ft/m</td>
+                </tr>
+                <tr>
+                    <td id="priceTd44">Rozetta ragasztása akrilozással</td>
+                    <td>1200 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd46">Tapétázás fűrészporos tapétával / vlies tapétával / kontakt tapétával / dekor tapéta</td>
+                    <td>1500 / 2300 / 4000 / 3500 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd48">Tapéta bordűr ragasztása</td>
+                    <td>800 Ft/m</td>
+                </tr>
+                <tr>
+                    <td id="priceTd50">Új nyílászáró mázolása, alapozással kompresszoros szórással</td>
+                    <td>8000 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd52">Régi nyílászáró mázolása, csiszolással, alapozással kompresszoros szórással</td>
+                    <td>10 000 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd54">Műanyag / fa / fém felületek mázolása, alapozással kompresszoros szórással</td>
+                    <td>7000 / 10 000 / 8600 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd56">Fűtés csövek mázolása 2 rétegben, alapozással</td>
+                    <td>1000 Ft/m</td>
+                </tr>
+                <tr>
+                    <td id="priceTd58">Korlát, ajtókeret mázolás 2 rétegben, alapozással</td>
+                    <td>1300 Ft/m</td>
+                </tr>
+                <tr>
+                    <td id="priceTd60">Horonyjavítás 0-5 cm vastagságig / 5 cm-nél nagyobb vastagságig</td>
+                    <td>2000 / 2300 Ft/m</td>
+                </tr>
+                <tr>
+                    <td id="priceTd62">Kültéri falfelületek tisztítása magasnyomású géppel</td>
+                    <td>600 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd64">Kültéri falfelületek alapozása</td>
+                    <td>1000 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd66">Kültéri falfestés 2 rétegben szórással, ecseteléssel, hengerrel</td>
+                    <td>3000 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd68">Díszítő festés</td>
+                    <td id="priceTd69">Előzetes egyeztetés alapján</td>
+                </tr>
+                <tr>
+                    <td id="priceTd70">Nyílászárók takarása</td>
+                    <td>1500 Ft/db</td>
+                </tr>
+                <tr>
+                    <td id="priceTd72">Tapadóhíddal felület előkészítés</td>
+                    <td>600 Ft/m<sup>2</sup></td>
+                </tr>
+                
+                <!-- GIPSZKARTONOZÁS -->
+                <tr><th colspan="2" class="empty-tr"></th></tr>
+                <tr><th id="priceTh4" colspan="2">Gipszkartonozás</th></tr>
+                <tr>
+                    <td id="priceTd74">Eldobozolás</td>
+                    <td>8000 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd76">Válaszfal építése</td>
+                    <td>9000 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd78">Álmennyezet építése</td>
+                    <td>9000 Ft/m<sup>2</sup></td>
+                </tr>
+                
+                <!-- HIDEGBURKOLÁS -->
+                <tr><th colspan="2" class="empty-tr"></th></tr>
+                <tr><th id="priceTh5" colspan="2">Hidegburkolás</th></tr>
+                <tr>
+                    <td id="priceTd80">Folyékony fóliázás</td>
+                    <td>500 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd82">Padlószint kiegyenlítés cementes bázisú önterülővel, alapozással</td>
+                    <td>4400 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd84">Járólap fektetés</td>
+                    <td>12 000 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd86">Csempézés</td>
+                    <td>10 000 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd88">Élvédőzés</td>
+                    <td>900 Ft/m</td>
+                </tr>
+                
+                <!-- MELEGBURKOLÁS -->
+                <tr><th colspan="2" class="empty-tr"></th></tr>
+                <tr><th id="priceTh6" colspan="2">Melegburkolás</th></tr>
+                <tr>
+                    <td id="priceTd90">Padlószint kiegyenlítés gipszes bázisú önterülővel, alapozással</td>
+                    <td>4400 Ft/m<sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td id="priceTd92">Vinyl padló fektetés (klikkes)</td>
+                    <td>4200 Ft/m<sup>2</sup>-tól</td>
+                </tr>
+                <tr>
+                    <td id="priceTd94">Vinyl padló fektetés (ragasztós)</td>
+                    <td>4800 Ft/m<sup>2</sup>-tól</td>
+                </tr>
+                <tr>
+                    <td id="priceTd96">Laminált padló fektetés</td>
+                    <td>2600 Ft/m<sup>2</sup>-tól</td>
+                </tr>
+                <tr>
+                    <td id="priceTd98">Szegőlécezés</td>
+                    <td>750 Ft/m</td>
+                </tr>
+                <tr>
+                    <td id="priceTd100">Padlóváltó fektetése</td>
+                    <td>1200 Ft/db</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="content">
+            <p id="priceP1">Áraink tájékoztató jellegűek, pontos árajánlatot csak helyszíni felmérés és egyeztetés után tudunk adni. A munkadíjak összege az adott mennyiségű és adott munkafolyamatokra vonatkoznak, amennyiben a munkavégzés közben felmerül az adott felületeknek felületi, anyagminőségi, előkezelési hibái, úgy azok javítási munkái további anyagi vonzatokkal járhatnak.</p>
+            <p id="priceP2">Keressen minket bizalommal <a href="tel:+36203475390">telefonon</a> vagy <a href="mailto:szobaotvenarnyalata@gmail.com">emailen</a> keresztül.</p>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CONTACT SECTION
+    ======================================== -->
+    <section class="contact" id="about">
+        <div class="contact-container">
+            <div class="contact-box">
+                <h2 id="contactH2">Dolgozzunk <span>együtt</span></h2>
+                <p id="contactP" class="desc">Keressen minket bizalommal, ha bármilyen felújítási vagy építési projektje van. Csapatunk rugalmasan és ügyfélközpontúan áll az Ön rendelkezésére.</p>
+                
+                <div class="contact-detail">
+                    <a href="tel:+36203475390"><i class="bx bxs-phone"></i></a>
+                    <div class="detail">
+                        <p id="contactPhone">Telefon</p>
+                        <p><a class="detail-phone" href="tel:+36203475390">+36 20 347-53-90</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <a href="mailto:szobaotvenarnyalata@gmail.com"><i class="bx bxs-envelope"></i></a>
+                    <div class="detail">
+                        <p>Email</p>
+                        <p><a class="detail-email" href="mailto:szobaotvenarnyalata@gmail.com">szobaotvenarnyalata@gmail.com</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <a href="https://maps.app.goo.gl/EDywMaG7orRQsuuH9" target="_blank"><i class="bx bxs-map"></i></a>
+                    <div class="detail">
+                        <p id="contactAddress">Cím</p>
+                        <p id="contactAddress2">Budapest 3. kerület, Magyarország</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-box">
+                <form id="contact-form">
+                    <h2 id="contactMe" class="heading">ÍRJON <span>NEKÜNK!</span></h2>
+                    <div class="field-box">
+                        <input id="form_name" name="form_name" class="input1Placeholder" type="text" placeholder="Teljes név" required>
+                        <input id="input-email" name="input-email" class="input2Placeholder" type="email" placeholder="Email" required>
+                        <input id="input-phone" name="input-phone" class="input3Placeholder" type="text" placeholder="Telefonszám" required>
+                        <input id="input-subject" name="input-subject" class="input4Placeholder" type="text" placeholder="Tárgy" required>
+                        <textarea class="input5Placeholder" name="input-text" id="input-text" placeholder="Az Ön üzenete" required></textarea>
+                    </div>
+                    <button id="contactBtn" type="submit" class="btn4">Küldés</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+    ======================================== -->
+    <footer class="footer keep">
+        <div class="footer-content">
+            <p id="footerP1">© A szoba 50 árnyalata. 2025</p>
+            <p id="footerP2">Minden jog fenntartva.</p>
+            <a href="imprint.html" id="footerImprint" class="imprint-link">Impresszum</a>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         FLOATING ELEMENTS
+    ======================================== -->
+    <div id="themeSwitcher" title="Sötét mód be-/kikapcsolása">
+        <i class="fas fa-sun" id="light"></i>
+        <i class="fas fa-moon" id="dark"></i>
+    </div>
+
+    <div id="scroll" title="Vissza a tetejére">
+        <i class='bx bxs-up-arrow-circle'></i>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
